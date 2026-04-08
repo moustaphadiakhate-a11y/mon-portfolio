@@ -1,0 +1,89 @@
+/* Variables mises à jour pour le thème sombre */
+:root {
+    --primary: #1a1a1a;
+    --secondary: #3498db;
+    --accent: #2ecc71;     /* Un vert "Émeraude" très lisible sur le noir */
+    --bg-dark: #121212;
+    --text-light: hsl(0, 0%, 88%);
+}
+/* Style spécifique pour ton titre en vert */
+.specialty {
+    color: var(--accent); /* Application du vert */
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Optionnel : On peut aussi mettre les titres de section en vert pour la cohérence */
+h2 {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: var(--bg-dark); /* Fond noir  */
+    color: var(--text-light);          /* Texte clair [cite: 17, 76] */
+}
+
+/* Navigation */
+nav {
+    background: var(--primary);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--secondary);
+}
+
+/* Grille de projets et Cartes */
+.card {
+    background-color: var(--card-bg); /* Fond de carte sombre  */
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+}
+
+.card h3 {
+    color: var(--secondary); /* Titres en couleur pour la visibilité */
+}
+
+/* Formulaires */
+input, textarea {
+    background-color: #252525;
+    color: green;
+    border: 1px solid var(--border);
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--secondary);
+    outline: none;
+}
+
+/* Titres */
+h1, h2 {
+    color: white;
+    text-align: center;
+}
